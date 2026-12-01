@@ -1,0 +1,48 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces";
+import Set from "../MC";
+
+const card: Card = {
+	set: Set,
+	name: {
+		ja: "コイル",
+	},
+
+	illustrator: "Hoshino KURO",
+	category: "Pokemon",
+	hp: 60,
+	types: ["Lightning"],
+
+	description: {
+		ja: "空中に 浮いたまま 移動して 左右の ユニットから 電磁波などを 放射する。",
+	},
+
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "ピッカリだま" },
+			damage: 20,
+			cost: ["Lightning"],
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "x2" }],
+	resistances: [],
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 863527,
+			},
+		},
+	],
+
+	retreat: 1,
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [81],
+};
+
+export default card;

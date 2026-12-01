@@ -1,0 +1,24 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../SC1a"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		'zh-tw': "亞洛"
+	},
+
+	illustrator: "take",
+	rarity: "Uncommon",
+	category: "Trainer",
+
+	effect: {
+		'zh-tw': "將自己的最多2張手牌丟棄，從自己的牌庫抽出其張數×2張卡。"
+	},
+
+	trainerType: "Supporter",
+	regulationMark: "D"
+}
+
+export default card

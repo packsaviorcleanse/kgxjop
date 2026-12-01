@@ -1,0 +1,29 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../S5R"
+
+const card: Card = {
+	rarity: "Uncommon",
+	set: Set,
+
+	name: {
+		ja: "コルニの気合い",
+		'zh-tw': "可爾妮的氣勢"
+	},
+
+	illustrator: "kirisAki",
+	category: "Trainer",
+
+	effect: {
+		ja: "自分の手札が6枚になるように、山札を引く。",
+		'zh-tw': "從牌庫抽卡直到自己的手牌滿6張為止。"
+	},
+
+	trainerType: "Supporter",
+	regulationMark: "E",
+	variants: [
+		{ type: "normal", thirdParty: { cardmarket: 533902, tcgplayer: 569107, cardtrader: 240077 } }
+	]
+}
+
+export default card

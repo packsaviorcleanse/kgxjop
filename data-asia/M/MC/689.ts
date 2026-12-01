@@ -1,0 +1,32 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces";
+import Set from "../MC";
+
+const card: Card = {
+	set: Set,
+	name: {
+		ja: "ブレイブバングル",
+	},
+
+	illustrator: "Toyste Beach",
+	category: "Trainer",
+
+	effect: {
+		ja: "このカードをつけているポケモン（「ルールを持つポケモン」をのぞく）が使うワザの、相手のバトル場の「ポケモンex」へのダメージは「+30」される。",
+	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 863991,
+			},
+		},
+	],
+
+	trainerType: "Tool",
+	regulationMark: "I",
+	rarity: "None",
+};
+
+export default card;

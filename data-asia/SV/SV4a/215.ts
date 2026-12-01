@@ -1,0 +1,60 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../SV4a"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		ja: "ホゲータ",
+		'zh-tw': "呆火鱷",
+		id: "Fuecoco"
+	},
+
+	illustrator: "OKACHEKE",
+	rarity: "Shiny rare",
+	category: "Pokemon",
+	dexId: [909],
+	hp: 80,
+	types: ["Fire"],
+
+	description: {
+		ja: "温かい 岩の上で 寝転び 四角い うろこから 取り込んだ 熱で 炎エネルギーを 作る。",
+		'zh-tw': "會躺在溫熱的岩石上，用四角形的鱗片所吸收的 熱能來製造火之能量。",
+		id: "Fuecoco berbaring di atas batu hangat dan menciptakan energi api dengan menyerap energi panas tersebut menggunakan sisik perseginya."
+	},
+
+	stage: "Basic",
+
+	attacks: [{
+		name: {
+			ja: "たいあたり",
+			'zh-tw': "撞擊",
+			id: "Serudukan"
+		},
+
+		damage: 20,
+		cost: ["Fire"]
+	}],
+
+	weaknesses: [{
+		type: "Water",
+		value: "×2"
+	}],
+
+	retreat: 2,
+	regulationMark: "G",
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 747569,
+				tcgplayer: 567616,
+				cardtrader: 270210,
+			},
+		},
+	]
+}
+
+export default card

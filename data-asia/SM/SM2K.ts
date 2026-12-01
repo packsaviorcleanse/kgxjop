@@ -1,0 +1,20 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+import { Set } from '../../interfaces'
+import serie from '../SM'
+
+const set: Set = {
+	id: 'SM2K',
+	name: {
+		ja: 'キミを待つ島々',
+		ko: '알로라의 햇빛'
+	},
+
+	serie: serie,
+
+	cardCount: {
+		official: 50
+	},
+	releaseDate: '2017-03-17'
+}
+
+export default set

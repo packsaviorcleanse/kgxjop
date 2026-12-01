@@ -1,0 +1,22 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../SV7s"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		th: "ทาโร่"
+	},
+
+	illustrator: "Sanosuke Sakuma",
+	category: "Energy",
+
+	effect: {
+		th: "นำการ์ดบนมือฝ่ายเราทั้งหมดใส่กลับไปในสำรับการ์ดแล้วสับ หลังจากนั้น จั่วการ์ด 4 ใบจากสำรับการ์ด ถ้าจำนวนการ์ดรางวัลที่เหลือของฝ่ายตรงข้ามน้อยกว่าหรือเท่ากับ 3 ใบ จำนวนการ์ดที่จั่วจะเป็น 8 ใบ"
+	},
+
+	regulationMark: "H"
+}
+
+export default card

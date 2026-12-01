@@ -1,0 +1,11 @@
+{
+	"extends": "./node_modules/@dzeio/config/tsconfig.base.json",
+	"exclude": ["node_modules/**", "**/node_modules/**"],
+	"compilerOptions": {
+		"outDir": "dist",
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"lib": ["ESNext"]
+	},
+	"include": ["src"]
+}

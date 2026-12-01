@@ -1,0 +1,22 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules
+
+
+# misc
+.DS_Store
+.env*
+
+# debug
+npm-debug.log*
+
+dist/
+*.asc
+
+/data/**/*.js
+
+
+# production
+/server/dist

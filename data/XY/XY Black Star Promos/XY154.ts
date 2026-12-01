@@ -1,0 +1,63 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import { Card } from '../../../interfaces'
+import Set from '../XY Black Star Promos'
+
+const card: Card = {
+	name: {
+		de: "Ho-Oh EX",
+		en: "Ho-Oh BREAK",
+		fr: "Ho-Oh TURBO",
+	},
+
+	illustrator: "5ban Graphics",
+	rarity: "Promo",
+	category: "Pokemon",
+	set: Set,
+
+	dexId: [
+		250,
+	],
+
+	hp: 150,
+
+	types: [
+		"Fire",
+	],
+
+	evolveFrom: {
+		en: "Ho-Oh",
+		fr: "Ho-Oh",
+	},
+
+	stage: "BREAK",
+
+	attacks: [
+		{
+			cost: [
+				"Fire",
+				"Fire",
+				"Fire",
+				"Colorless",
+				"Colorless",
+			],
+			name: {
+				en: "Shining Flame",
+				fr: "Flamme Brillante",
+			},
+			effect: {
+				en: "This Pokémon can't use Shining Flame during your next turn.",
+				fr: "Ce Pokémon ne peut pas utiliser Flamme Brillante pendant votre prochain tour."
+			},
+			damage: 160,
+
+		},
+	],
+
+	retreat: 0,
+
+	thirdParty: {
+		cardmarket: 291590
+	}
+}
+
+export default card

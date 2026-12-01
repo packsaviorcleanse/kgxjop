@@ -1,0 +1,30 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces";
+import Set from "../M3";
+
+const card: Card = {
+	set: Set,
+	name: {
+		ja: "ミアレガレット",
+	},
+
+	illustrator: "5ban Graphics",
+	category: "Trainer",
+
+	effect: {
+		ja: "自分のバトルポケモンのHPを「20」回復し、特殊状態も1つ回復する。",
+	},
+
+	variants: [{"type": "normal"}],
+
+	trainerType: "Item",
+	regulationMark: "I",
+	rarity: "Uncommon",
+
+	thirdParty: {
+		cardmarket: 868067,
+		tcgplayer: 674390,
+	},
+};
+
+export default card;

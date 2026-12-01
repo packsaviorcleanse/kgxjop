@@ -1,0 +1,35 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../Crown Zenith"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		en: "Fire Energy",
+		fr: "Énergie Feu",
+		es: "Energía Fuego",
+		it: "Energia Fuoco",
+		pt: "Energia de Fogo",
+		de: "Feuer-Energie"
+	},
+
+	rarity: "Ultra Rare",
+	category: "Energy",
+	energyType: "Normal",
+
+
+	
+
+	variants: [
+		{
+			type: 'holo',
+			thirdParty: {
+				cardmarket: 691872,
+				tcgplayer: 478115
+			}
+		},
+	],
+}
+
+export default card

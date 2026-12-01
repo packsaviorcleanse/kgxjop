@@ -1,0 +1,40 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../SCD"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		'zh-tw': "伊布"
+	},
+
+	illustrator: "0313",
+	category: "Pokemon",
+	hp: 50,
+	types: ["Colorless"],
+	stage: "Basic",
+
+	attacks: [{
+		name: {
+			'zh-tw': "連續舞步"
+		},
+
+		effect: {
+			'zh-tw': "擲硬幣直到出現反面，造成正面出現的次數×30點傷害。"
+		},
+
+		damage: "30×",
+		cost: ["Colorless"]
+	}],
+
+	weaknesses: [{
+		type: "Fighting",
+		value: "×2"
+	}],
+
+	retreat: 1,
+	regulationMark: "E"
+}
+
+export default card

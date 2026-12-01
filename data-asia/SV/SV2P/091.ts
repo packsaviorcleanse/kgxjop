@@ -1,0 +1,32 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../SV2P"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		ja: "ピーニャ"
+	},
+
+	illustrator: "kantaro",
+	category: "Trainer",
+
+	effect: {
+		ja: "相手のポケモン全員についている特殊エネルギーをそれぞれ1個ずつ選び、トラッシュする。"
+	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 707658,
+				tcgplayer: 567848,
+			},
+		},
+	],
+
+	trainerType: "Supporter"
+}
+
+export default card

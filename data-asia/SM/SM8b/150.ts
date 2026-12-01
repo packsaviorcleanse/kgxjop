@@ -1,0 +1,31 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces";
+import Set from "../SM8b";
+
+const card: Card = {
+	set: Set,
+	name: {
+		ja: "ユニットエネルギー闘悪妖",
+	},
+
+	illustrator: "",
+	category: "Energy",
+	energyType: "Special",
+
+	effect: {
+		ja: "このカードは、ポケモンについているかぎり、[闘][悪][妖]の3つのタイプのエネルギー1個ぶんとしてはたらく。ポケモンについていないなら、[無]エネルギー1個ぶんとしてはたらく。",
+	},
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 551246,
+			},
+		},
+	],
+
+	rarity: "None",
+};
+
+export default card;

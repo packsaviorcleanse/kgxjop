@@ -1,0 +1,31 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces";
+import Set from "../SM6";
+
+const card: Card = {
+	set: Set,
+	name: {
+		ja: "フラダリ",
+	},
+
+	illustrator: "Hitoshi Ariga",
+	category: "Trainer",
+
+	effect: {
+		ja: "自分の場の[炎]ポケモンの数ぶん、相手のトラッシュにある好きなカードを、ロストゾーンに置く。",
+	},
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 559634,
+			},
+		},
+	],
+
+	trainerType: "Supporter",
+	rarity: "Rare Holo",
+};
+
+export default card;

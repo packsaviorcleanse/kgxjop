@@ -1,0 +1,23 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../Fantastical Parade"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		en: "Protective Poncho"
+	},
+
+	illustrator: "Toyste Beach",
+	rarity: "Crown",
+	category: "Trainer",
+
+	effect: {
+		en: "As long as the Pokémon this card is attached to is on your Bench, prevent all damage done to that Pokémon by your opponent's attacks and Abilities."
+	},
+
+	trainerType: "Tool"
+}
+
+export default card

@@ -1,0 +1,37 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import { Set } from '../../interfaces'
+import serie from '../Sun & Moon'
+
+const smp: Set = {
+	id: "smp",
+
+	name: {
+		en: "SM Black Star Promos",
+		pt: "Sol e Lua Promos",
+		fr: "Promo SM",
+		es: "SL Cartas de promoción",
+		it: "SL Promo",
+		de: "SM Promokarten"
+	},
+
+	serie: serie,
+	tcgOnline: "PR-SM",
+
+	cardCount: {
+		official: 248
+	},
+
+	releaseDate: "2017-02-03",
+
+	abbreviations: {
+		official: "SMP",
+		fr: "PSM"
+	},
+
+	thirdParty: {
+		cardmarket: 1757,
+		tcgplayer: 1861
+	}
+}
+
+export default smp

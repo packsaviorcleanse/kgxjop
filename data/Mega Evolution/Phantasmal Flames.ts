@@ -1,0 +1,36 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import { Set } from '../../interfaces'
+import serie from '../Mega Evolution'
+
+const set: Set = {
+	id: "me02",
+
+	name: {
+		de: "Fatale Flammen",
+		en: "Phantasmal Flames",
+		es: "Fuegos Fantasmales",
+		'es-mx': "Llamaradas Fantasmales",
+		fr: "Flammes Fantasmagoriques",
+		it: "Fiamme Spettrali",
+		pt: "Fogo Fantasmagórico"
+	},
+
+	serie: serie,
+
+	cardCount: {
+		official: 94
+	},
+
+	releaseDate: "2025-11-14",
+
+	abbreviations: {
+		official: "PFL"
+	},
+
+	thirdParty: {
+		cardmarket: 6299,
+		tcgplayer: 24448
+	}
+}
+
+export default set

@@ -1,0 +1,32 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from '../../../interfaces'
+import Set from '../Power Keepers'
+
+const card: Card = {
+	name: {
+		en: "Psychic Energy",
+		fr: "Énergie Psy",
+		de: "Psychoenergie"
+	},
+
+	illustrator: undefined,
+	rarity: "Rare",
+	category: "Energy",
+	set: Set,
+	stage: "Basic",
+	energyType: "Normal",
+
+	thirdParty: {
+		cardmarket: 277413,
+		tcgplayer: 88422
+	},
+
+	variants: [
+		{
+			type: "holo"
+		}
+	]
+}
+
+export default card
+

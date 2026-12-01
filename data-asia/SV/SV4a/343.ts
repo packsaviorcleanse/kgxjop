@@ -1,0 +1,39 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../SV4a"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		ja: "ネモ",
+		'zh-tw': "妮莫",
+		id: "Nemola"
+	},
+
+	illustrator: "Sanosuke Sakuma",
+	rarity: "Ultra Rare",
+	category: "Trainer",
+
+	effect: {
+		ja: "自分の山札を3枚引く。",
+		'zh-tw': "從自己的牌庫抽出3張卡。",
+		id: "Ambil 3 kartu dari atas Deck sendiri."
+	},
+
+	trainerType: "Supporter",
+	regulationMark: "G",
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 747697,
+				tcgplayer: 577565,
+				cardtrader: 270361,
+			},
+		},
+	]
+}
+
+export default card

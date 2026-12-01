@@ -1,0 +1,26 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+import { Card } from '../../../interfaces'
+import Set from '../XY trainer Kit (Latios)'
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		en: "Fighting Energy",
+		fr: "Énergie Combat",
+		es: "Energía Lucha",
+		it: "Energia Lotta",
+		pt: "Energia de Luta",
+		de: "Kampf-Energie"
+	},
+
+	rarity: "Common",
+	category: "Energy",
+	energyType: "Normal",
+
+	thirdParty: {
+		tcgplayer: 98351
+	}
+}
+
+export default card

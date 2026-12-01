@@ -1,0 +1,34 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import { Card } from '../../../interfaces'
+import Set from '../Evolving Skies'
+
+const card: Card = {
+	set: Set,
+
+
+	name: {
+		en: "Darkness Energy",
+		fr: "Énergie Obscurité",
+		es: "Energía Oscura",
+		it: "Energia Oscurità",
+		pt: "Energia Noturna",
+		de: "Finsternis-Energie"
+	},
+
+	rarity: "Secret Rare",
+	category: "Energy",
+	energyType: "Normal",
+
+	variants: [
+		{
+			type: 'holo',
+			foil: 'gold',
+			thirdParty: {
+				cardmarket: 574294,
+				tcgplayer: 246811
+			}
+		},
+	],
+}
+
+export default card

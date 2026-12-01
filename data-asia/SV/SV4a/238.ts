@@ -1,0 +1,66 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { Card } from "../../../interfaces"
+import Set from "../SV4a"
+
+const card: Card = {
+	set: Set,
+
+	name: {
+		ja: "ビリリダマ",
+		'zh-tw': "霹靂電球",
+		id: "Voltorb"
+	},
+
+	illustrator: "Misa Tsutsui",
+	rarity: "Shiny rare",
+	category: "Pokemon",
+	dexId: [100],
+	hp: 60,
+	types: ["Lightning"],
+
+	description: {
+		ja: "転がって 移動するので 地面が デコボコだと ショックで 爆発してしまう。",
+		'zh-tw': "靠著翻滾身體來移動，如果地面凹凸不平， 就會受到衝擊而爆炸。",
+		id: "Karena Voltorb berpindah-pindah dengan bergelinding, Pokémon ini akan meledak karena guncangan ketika melewati tanah yang tidak rata."
+	},
+
+	stage: "Basic",
+
+	attacks: [{
+		name: {
+			ja: "ローリングアタック",
+			'zh-tw': "回轉攻擊",
+			id: "Rolling Attack"
+		},
+
+		effect: {
+			ja: "コインを1回投げオモテなら、20ダメージ追加。",
+			'zh-tw': "擲1次硬幣若為正面，則增加20點傷害。",
+			id: "Lempar koin 1 kali. Jika hasilnya sisi depan, kerusakan yang diberikan bertambah sejumlah 20."
+		},
+
+		damage: "10+",
+		cost: ["Lightning"]
+	}],
+
+	weaknesses: [{
+		type: "Fighting",
+		value: "×2"
+	}],
+
+	retreat: 1,
+	regulationMark: "G",
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 747592,
+				tcgplayer: 567639,
+				cardtrader: 270214,
+			},
+		},
+	]
+}
+
+export default card
